@@ -36,3 +36,5 @@ To refine a mesh without label data, run `python refine_growpatch.py --help` for
 ## Data and license
 
 Papyrus Compass code is MIT licensed. The reference coordinates come from [ATLAS-15k by Qualzz20](https://huggingface.co/datasets/Qualzz20/ATLAS-15k), revision `fabd0c5496d5584a5f4c5783ee60d471198e182f`, labeled MIT on the dataset card. The CT scans and M7 predictions come from Vesuvius Challenge Open Data and retain their source terms. The included TIFF XYZ meshes are cached outputs of VC3D GrowPatch. [Sources, patch IDs and anchors](fixtures/manifest.json) · [Crop hashes](evidence/atlas15k-guided-wide-inputs.json)
+
+[Evaluation protocol and baseline settings](EVALUATION.md)
