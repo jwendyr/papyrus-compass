@@ -1,0 +1,49 @@
+{
+  "atlas_revision": "fabd0c5496d5584a5f4c5783ee60d471198e182f",
+  "cases": {
+    "H-PHerc0846B": {
+      "atlas_id": "PHerc0846B-x02242-y04757-z03985",
+      "anchor_zyx": [
+        3985,
+        4757,
+        2242
+      ],
+      "scan": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0846B/volumes/20250804142305-9.362um-1.2m-113keV-masked.zarr/0",
+      "m7": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0846B/representations/predictions/surfaces/20250804142305-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+      "voxel_um": 9.362
+    },
+    "H-PHerc0175B": {
+      "atlas_id": "PHerc0175B-x06931-y02701-z06162",
+      "anchor_zyx": [
+        6162,
+        2701,
+        6931
+      ],
+      "scan": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0175B/volumes/20250521125822-8.640um-1.2m-116keV-masked.zarr/0",
+      "m7": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0175B/representations/predictions/surfaces/20250521125822-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+      "voxel_um": 8.64
+    },
+    "H-PHerc0483B": {
+      "atlas_id": "PHerc0483B-x04993-y05545-z09279",
+      "anchor_zyx": [
+        9279,
+        5545,
+        4993
+      ],
+      "scan": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0483B/volumes/20251124083638-8.640um-1.2m-116keV-masked.zarr/0",
+      "m7": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0483B/representations/predictions/surfaces/20251124083638-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+      "voxel_um": 8.64
+    },
+    "H-PHerc0841": {
+      "atlas_id": "PHerc0841-x02142-y02968-z03683",
+      "anchor_zyx": [
+        3683,
+        2968,
+        2142
+      ],
+      "scan": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/volumes/20250821151531-9.366um-1.2m-113keV-masked.zarr/0",
+      "m7": "https://vesuvius-challenge-open-data.s3.amazonaws.com/PHerc0841/representations/predictions/surfaces/20250821151531-surface-20260413222639-surface-m7-L0-th0.2.zarr/0",
+      "voxel_um": 9.366
+    }
+  }
+}
