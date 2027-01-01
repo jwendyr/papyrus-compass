@@ -33,6 +33,12 @@ Set `--radius 152` and use a fresh output directory to reproduce the wider compa
 
 To refine a mesh without label data, run `python refine_growpatch.py --help` for options taking an aligned crop or original Zarr arrays.
 
+## CUDA and fast math experiment
+
+A separate surface-propagation experiment on six PHerc. Paris 4 CT regions used an NVIDIA T4. The median of the six per-region warm-run medians was 0.729 s on CPU, 0.258 s on standard CUDA, and 0.237 s in the CUDA fast math mode. The measured stage included CT transfer, sampling, and mesh growth. Both CUDA modes produced vertex coordinates and validity masks identical to the CPU output on those six regions.
+
+The experimental fast math mode keeps FP32 arithmetic and limits CT upload and filtering to the sampled region plus the required filter margin. The public GrowPatch refinement and ATLAS-15k replay documented here run on CPU.
+
 ## Data and license
 
 Papyrus Compass code is MIT licensed. The reference coordinates come from [ATLAS-15k by Qualzz20](https://huggingface.co/datasets/Qualzz20/ATLAS-15k), revision `fabd0c5496d5584a5f4c5783ee60d471198e182f`, labeled MIT on the dataset card. The CT scans and M7 predictions come from Vesuvius Challenge Open Data and retain their source terms. The included TIFF XYZ meshes are cached outputs of VC3D GrowPatch. [Sources, patch IDs and anchors](fixtures/manifest.json) · [Crop hashes](evidence/atlas15k-guided-wide-inputs.json)
