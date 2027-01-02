@@ -1,0 +1,86 @@
+{
+  "gpu": "Tesla T4",
+  "torch": "2.7.1+cu128",
+  "tf32_override": "0",
+  "scope": "In-process propagation including CT transfer, sampling and mesh growth. Six warm runs per mode and cube, alternating the order.",
+  "cases": [
+    {
+      "cube": "02000_02512_05072",
+      "seconds_median": {
+        "cpu": 0.773961,
+        "cuda": 0.298145,
+        "cuda_fast": 0.288411
+      },
+      "cpu_vertices": 1324,
+      "different_vertices": {
+        "cuda": 0,
+        "cuda_fast": 0
+      }
+    },
+    {
+      "cube": "01744_02000_04816",
+      "seconds_median": {
+        "cpu": 0.786023,
+        "cuda": 0.290635,
+        "cuda_fast": 0.27514
+      },
+      "cpu_vertices": 1389,
+      "different_vertices": {
+        "cuda": 0,
+        "cuda_fast": 0
+      }
+    },
+    {
+      "cube": "08400_04304_03024",
+      "seconds_median": {
+        "cpu": 0.735932,
+        "cuda": 0.26036,
+        "cuda_fast": 0.237995
+      },
+      "cpu_vertices": 1364,
+      "different_vertices": {
+        "cuda": 0,
+        "cuda_fast": 0
+      }
+    },
+    {
+      "cube": "08656_04304_04048",
+      "seconds_median": {
+        "cpu": 0.714158,
+        "cuda": 0.23384,
+        "cuda_fast": 0.220525
+      },
+      "cpu_vertices": 1197,
+      "different_vertices": {
+        "cuda": 0,
+        "cuda_fast": 0
+      }
+    },
+    {
+      "cube": "10192_03024_05072",
+      "seconds_median": {
+        "cpu": 0.722029,
+        "cuda": 0.255343,
+        "cuda_fast": 0.235509
+      },
+      "cpu_vertices": 1504,
+      "different_vertices": {
+        "cuda": 0,
+        "cuda_fast": 0
+      }
+    },
+    {
+      "cube": "10192_04048_04560",
+      "seconds_median": {
+        "cpu": 0.711164,
+        "cuda": 0.224407,
+        "cuda_fast": 0.201443
+      },
+      "cpu_vertices": 1177,
+      "different_vertices": {
+        "cuda": 0,
+        "cuda_fast": 0
+      }
+    }
+  ]
+}

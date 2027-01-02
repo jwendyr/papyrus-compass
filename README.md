@@ -35,7 +35,7 @@ To refine a mesh without label data, run `python refine_growpatch.py --help` for
 
 ## CUDA and fast math experiment
 
-A separate surface-propagation experiment on six PHerc. Paris 4 CT regions used an NVIDIA T4. The median of the six per-region warm-run medians was 0.729 s on CPU, 0.258 s on standard CUDA, and 0.237 s in the CUDA fast math mode. The measured stage included CT transfer, sampling, and mesh growth. Both CUDA modes produced vertex coordinates and validity masks identical to the CPU output on those six regions.
+A separate surface-propagation experiment on six PHerc. Paris 4 CT regions used an NVIDIA T4. The median of the six per-region warm-run medians was 0.729 s on CPU, 0.258 s on standard CUDA, and 0.237 s in the CUDA fast math mode. The measured stage included CT transfer, sampling, and mesh growth. Both CUDA modes produced vertex coordinates and validity masks identical to the CPU output on those six regions. Each mode was timed six times per region after warm-up, alternating the order. [Per-region timings and mismatch counts](evidence/cuda-paris4-propagation.json)
 
 The experimental fast math mode keeps FP32 arithmetic and limits CT upload and filtering to the sampled region plus the required filter margin. The public GrowPatch refinement and ATLAS-15k replay documented here run on CPU.
 
